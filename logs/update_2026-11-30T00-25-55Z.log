@@ -1,0 +1,23 @@
+2026-11-30T00:25:55Z INFO Logging to /tmp/logs/update_2026-11-30T00-25-55Z.log.
+2026-11-30T00:25:55Z INFO Update qualifying-lfp-content-ids (base directory /tmp).
+2026-11-30T00:26:00Z INFO Processing 17 items (204314 already recorded).
+2026-11-30T00:26:02Z INFO [1/17] 7967033d-4122-4c61-abfe-32d39e22fa56: does not qualify; 1.9 s; peak memory 356 MiB.
+2026-11-30T00:26:04Z INFO [2/17] 7fb38074-47a6-4079-afad-fa4773d992e4: does not qualify; 1.8 s; peak memory 356 MiB.
+2026-11-30T00:26:06Z INFO [3/17] 8010d1d4-d9ee-4588-9aff-8273826923e6: does not qualify; 1.9 s; peak memory 356 MiB.
+2026-11-30T00:26:07Z INFO [4/17] 9616e158-a725-4835-b415-58cb2c813d9a: does not qualify; 1.7 s; peak memory 356 MiB.
+2026-11-30T00:26:11Z INFO [5/17] a7c49719-a32d-459d-9aa9-8558826d61d0: qualifies; 3.4 s; peak memory 356 MiB.
+2026-11-30T00:26:13Z INFO [6/17] ab159b28-db03-4259-8c14-759a32a7e69d: does not qualify; 1.7 s; peak memory 356 MiB.
+2026-11-30T00:26:14Z INFO [7/17] acfdf0cf-948d-4823-b77b-dd64fa4f52f8: does not qualify; 1.7 s; peak memory 356 MiB.
+2026-11-30T00:26:16Z INFO [8/17] ae37677a-757e-44f6-82c4-d656f41961c7: does not qualify; 2.1 s; peak memory 356 MiB.
+2026-11-30T00:26:18Z INFO [9/17] b783f229-39ce-477a-ac98-44d3f307a05c: does not qualify; 1.5 s; peak memory 356 MiB.
+2026-11-30T00:26:20Z INFO [10/17] cc047dfe-47ac-4cb5-aa75-76d40f867162: does not qualify; 1.7 s; peak memory 356 MiB.
+2026-11-30T00:26:21Z INFO [11/17] ccb1652c-28a5-45df-a9f9-2ead920f3277: does not qualify; 1.7 s; peak memory 356 MiB.
+2026-11-30T00:26:24Z INFO [12/17] de096722-f12a-460d-a572-354092a36e8f: does not qualify; 3.0 s; peak memory 356 MiB.
+2026-11-30T00:26:29Z INFO [13/17] ebbb8348-d5c8-4378-aa1d-8ed7a9f4859a: does not qualify; 4.8 s; peak memory 356 MiB.
+2026-11-30T00:26:31Z INFO [14/17] f5d0d1a8-c258-4d31-8685-6a6e3dc571e9: does not qualify; 1.7 s; peak memory 356 MiB.
+2026-11-30T00:26:35Z INFO [15/17] f9583287-ffd5-4d3b-874d-4ec292068c97: does not qualify; 4.0 s; peak memory 356 MiB.
+2026-11-30T00:26:36Z INFO [16/17] fa9b984a-7286-4eb7-a621-d85cbd90669c: does not qualify; 1.9 s; peak memory 356 MiB.
+2026-11-30T00:26:38Z INFO [17/17] fdf9b5fd-0a3c-417c-a719-26dfae1029e1: does not qualify; 1.5 s; peak memory 356 MiB.
+2026-11-30T00:26:39Z INFO Wrote 204331 records to /tmp/derivatives/qualifying_lfp_content_ids.zarr (17 new, 0 failed) in 0.6 min (peak memory 438 MiB).
+2026-11-30T00:26:39Z INFO Batch summary: considered=17 new=17 failed=0 left=0 stopped=none
+2026-11-30T00:26:40Z INFO Progress: 204,272 of 204,272 candidates recorded (100.0%).
