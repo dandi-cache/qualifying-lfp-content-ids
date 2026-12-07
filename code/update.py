@@ -18,12 +18,28 @@ import dandi_cache_utils as dandi_cache
 #: They are excluded from later runs, since a failure here repeats rather than resolves.
 ERROR_IDS = "error_ids.jsonl"
 
-# Resolving an asset through the DANDI API and streaming it through SpikeInterface fail for
-# unrelated reasons, and a week of failures is only triageable when each kind has its own log.
+# Streaming through SpikeInterface has a log of its own, so a week of its failures is triageable
+# apart from anything unexpected.
 STAGES = {
-    "retrieving asset information from the DANDI API": "dandi_api_errors.txt",
     "reading the ElectricalSeries rates": "spikeinterface_errors.txt",
 }
+
+
+def content_url(*, content_id: str, path: str) -> str:
+    """The public URL of the content a content ID names, for a streaming reader.
+
+    Not looked up by path through the DANDI API. The API finds a path in the Dandiset's most recent
+    published version, while upstream lists a path from whichever version holds it, often only the
+    draft, so an asset added since the last publication was not found. A path can also hold other
+    content in another version. The content ID names exactly the bytes this cache answers for.
+
+    The path only says whether the content is an HDF5 blob or a Zarr store.
+    """
+    if dandi_cache.nwb.is_zarr_path(path):
+        url = dandi_cache.s3.zarr_url(content_id)
+    else:
+        url = dandi_cache.s3.blob_url(content_id)
+    return url
 
 
 def file_qualifies(url: str, /) -> bool:
@@ -47,15 +63,12 @@ def main() -> None:
         content_id for content_id in locations if content_id not in error_ids and validity.get(content_id) is True
     ]
 
-    resolver = dandi_cache.api.AssetResolver()
-
     def assess(content_id, item) -> bool:
         dandiset_id, path = dandi_cache.api.split_location(locations[content_id])
         # Reported with any failure, so an error log names the asset rather than only its content ID.
         item.context.update({"dandiset ID": dandiset_id, "path": path})
 
-        item.stage = "retrieving asset information from the DANDI API"
-        url = resolver.content_url(dandiset_id, path)
+        url = content_url(content_id=content_id, path=path)
         item.context["URL"] = url
 
         item.stage = "reading the ElectricalSeries rates"

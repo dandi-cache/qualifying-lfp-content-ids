@@ -6,10 +6,10 @@ This cache catalogs NWB content IDs (from public Dandisets) that contain at leas
 It is derived from the [`content-id-to-valid-nwb-file`](https://github.com/dandi-cache/content-id-to-valid-nwb-file)
 cache: content IDs already known not to open as a valid NWB file are skipped, so this cache
 never spends a network round trip on an asset that would only fail. For each remaining
-content ID not yet processed, it resolves the dandiset ID/path of the NWB asset (via
-`content-id-to-valid-nwb-file`'s own [`content-id-to-nwb-file`](https://github.com/dandi-cache/content-id-to-nwb-file)
-dependency), opens the asset remotely, and inspects the sampling rate of any acquisition
-`ElectricalSeries` it contains.
+content ID not yet processed, it streams the content ID's own bytes from the DANDI archive's
+public bucket, and inspects the sampling rate of any acquisition `ElectricalSeries` they contain.
+The asset's path (from [`content-id-to-nwb-file`](https://github.com/dandi-cache/content-id-to-nwb-file))
+only says whether the content is an HDF5 file or a Zarr store.
 
 Updated frequently.
 
