@@ -22,7 +22,8 @@ outputs = [
 [[inputs]]
 name = "content-id-to-valid-nwb-file"
 
-# How a content ID is resolved to the Dandiset and path the DANDI API needs to hand back a URL.
+# Each content ID's Dandiset and path. The file is streamed by its content ID, so the path only says
+# whether it is an HDF5 blob or a Zarr store, and names the asset in an error log.
 #
 # Declared directly rather than reached for inside the other input's own `sourcedata/`. It was
 # only ever readable there because `content-id-to-valid-nwb-file` happens to depend on it, which
