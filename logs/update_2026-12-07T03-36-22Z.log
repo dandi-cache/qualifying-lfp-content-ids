@@ -1,0 +1,18 @@
+2026-12-07T03:36:22Z INFO Logging to /tmp/logs/update_2026-12-07T03-36-22Z.log.
+2026-12-07T03:36:22Z INFO Update qualifying-lfp-content-ids (base directory /tmp).
+2026-12-07T03:36:27Z INFO Processing 12 items (207791 already recorded).
+2026-12-07T03:36:28Z INFO [1/12] 2c7638cf-a72f-4112-98a9-d2e967cd1962: does not qualify; 1.7 s; peak memory 361 MiB.
+2026-12-07T03:36:30Z INFO [2/12] 2c9e55b4-2134-49ee-a2d3-d58c81ef62da: does not qualify; 1.5 s; peak memory 361 MiB.
+2026-12-07T03:36:31Z INFO [3/12] 2cb92bc5-2254-4d46-a212-a655d244552c: does not qualify; 1.3 s; peak memory 361 MiB.
+2026-12-07T03:36:33Z INFO [4/12] 2ccdfb0b-dacf-491b-af67-8b5c8384e9d1: does not qualify; 1.5 s; peak memory 361 MiB.
+2026-12-07T03:36:34Z INFO [5/12] 2d6a7158-2cd7-4b8f-bfb7-978864cb2d24: does not qualify; 1.6 s; peak memory 361 MiB.
+2026-12-07T03:36:36Z INFO [6/12] 2da447ec-46a5-4680-acec-9c2cd9722bf5: does not qualify; 1.6 s; peak memory 361 MiB.
+2026-12-07T03:36:39Z INFO [7/12] 2dd66ad9-e7d9-4b96-9de1-4a90ca416048: does not qualify; 3.0 s; peak memory 361 MiB.
+2026-12-07T03:36:40Z INFO [8/12] 2dece7be-3d91-4e13-9e3c-6de229bca99e: does not qualify; 1.4 s; peak memory 361 MiB.
+2026-12-07T03:36:42Z INFO [9/12] 2df57187-fa27-4213-a961-db70d9621f14: does not qualify; 1.4 s; peak memory 361 MiB.
+2026-12-07T03:36:45Z INFO [10/12] 2e15113c-51fd-41e8-9d36-5dbe3a98b18d: qualifies; 3.0 s; peak memory 361 MiB.
+2026-12-07T03:36:46Z INFO [11/12] 2e3098c8-c1b3-4b74-981d-31a90845344c: does not qualify; 1.3 s; peak memory 361 MiB.
+2026-12-07T03:36:47Z INFO [12/12] 2e47e02d-07a6-4789-a4d4-99183cfa6a49: does not qualify; 1.4 s; peak memory 361 MiB.
+2026-12-07T03:36:49Z INFO Wrote 207803 records to /tmp/derivatives/qualifying_lfp_content_ids.zarr (12 new, 0 failed) in 0.3 min (peak memory 440 MiB).
+2026-12-07T03:36:49Z INFO Batch summary: considered=12 new=12 failed=0 left=0 stopped=none
+2026-12-07T03:36:49Z INFO Progress: 207,742 of 207,742 candidates recorded (100.0%).
