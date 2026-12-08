@@ -350757,3 +350757,249 @@ Traceback (most recent call last):
 AttributeError: module 'spikeinterface.extractors' has no attribute 'NwbRecordingExtractor'. Did you mean: 'ZarrRecordingExtractor'?
 
 
+Error while reading the ElectricalSeries rates for `1fce6136-8c26-42bc-b539-99a3700e6737` (dandiset ID 001778, path multiplane-ophys_755252_2025-01-13_09-33-41_processed_         2025-10-10_06-39-53.nwb.zarr, URL https://dandiarchive.s3.amazonaws.com/zarr/1fce6136-8c26-42bc-b539-99a3700e6737/)!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 75, in assess
+    return file_qualifies(url)
+  File "/workspace/code/update.py", line 47, in file_qualifies
+    return any(
+        _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+    )
+  File "/workspace/code/update.py", line 48, in <genexpr>
+    _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/code/_local_utils.py", line 26, in get_acquisition_recordings
+    series_paths = spikeinterface.extractors.NwbRecordingExtractor.fetch_available_electrical_series_paths(
+        file_path=url, stream_mode="remfile"
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 919, in fetch_available_electrical_series_paths
+    file_handle = read_file_from_backend(
+        file_path=file_path,
+        stream_mode=stream_mode,
+        storage_options=storage_options,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 60, in read_file_from_backend
+    rfile = remfile.File(file_path)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the ElectricalSeries rates for `22098eed-4a09-493e-a6fe-329a30eeb7a5` (dandiset ID 001778, path multiplane-ophys_788406_2025-07-29_10-20-34_processed_         2025-10-01_05-25-39.nwb.zarr, URL https://dandiarchive.s3.amazonaws.com/zarr/22098eed-4a09-493e-a6fe-329a30eeb7a5/)!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 75, in assess
+    return file_qualifies(url)
+  File "/workspace/code/update.py", line 47, in file_qualifies
+    return any(
+        _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+    )
+  File "/workspace/code/update.py", line 48, in <genexpr>
+    _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/code/_local_utils.py", line 26, in get_acquisition_recordings
+    series_paths = spikeinterface.extractors.NwbRecordingExtractor.fetch_available_electrical_series_paths(
+        file_path=url, stream_mode="remfile"
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 919, in fetch_available_electrical_series_paths
+    file_handle = read_file_from_backend(
+        file_path=file_path,
+        stream_mode=stream_mode,
+        storage_options=storage_options,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 60, in read_file_from_backend
+    rfile = remfile.File(file_path)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the ElectricalSeries rates for `283be484-5448-4041-9ba4-7dbe78786c68` (dandiset ID 001778, path multiplane-ophys_767018_2025-02-17_12-20-01_processed_         2025-09-08_04-07-43.nwb.zarr, URL https://dandiarchive.s3.amazonaws.com/zarr/283be484-5448-4041-9ba4-7dbe78786c68/)!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 75, in assess
+    return file_qualifies(url)
+  File "/workspace/code/update.py", line 47, in file_qualifies
+    return any(
+        _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+    )
+  File "/workspace/code/update.py", line 48, in <genexpr>
+    _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/code/_local_utils.py", line 26, in get_acquisition_recordings
+    series_paths = spikeinterface.extractors.NwbRecordingExtractor.fetch_available_electrical_series_paths(
+        file_path=url, stream_mode="remfile"
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 919, in fetch_available_electrical_series_paths
+    file_handle = read_file_from_backend(
+        file_path=file_path,
+        stream_mode=stream_mode,
+        storage_options=storage_options,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 60, in read_file_from_backend
+    rfile = remfile.File(file_path)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the ElectricalSeries rates for `29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc` (dandiset ID 001778, path multiplane-ophys_755252_2025-01-14_12-09-40_processed_         2025-09-05_21-16-25.nwb.zarr, URL https://dandiarchive.s3.amazonaws.com/zarr/29a8a7f0-91f8-4eeb-bdb5-0f4be81d8ccc/)!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 75, in assess
+    return file_qualifies(url)
+  File "/workspace/code/update.py", line 47, in file_qualifies
+    return any(
+        _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+    )
+  File "/workspace/code/update.py", line 48, in <genexpr>
+    _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/code/_local_utils.py", line 26, in get_acquisition_recordings
+    series_paths = spikeinterface.extractors.NwbRecordingExtractor.fetch_available_electrical_series_paths(
+        file_path=url, stream_mode="remfile"
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 919, in fetch_available_electrical_series_paths
+    file_handle = read_file_from_backend(
+        file_path=file_path,
+        stream_mode=stream_mode,
+        storage_options=storage_options,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 60, in read_file_from_backend
+    rfile = remfile.File(file_path)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the ElectricalSeries rates for `2b15f4ba-02a3-4b27-8a5b-9f138ab573b4` (dandiset ID 001778, path multiplane-ophys_790322_2025-07-12_10-41-51_processed_         2025-10-06_23-30-36.nwb.zarr, URL https://dandiarchive.s3.amazonaws.com/zarr/2b15f4ba-02a3-4b27-8a5b-9f138ab573b4/)!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 75, in assess
+    return file_qualifies(url)
+  File "/workspace/code/update.py", line 47, in file_qualifies
+    return any(
+        _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+    )
+  File "/workspace/code/update.py", line 48, in <genexpr>
+    _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/code/_local_utils.py", line 26, in get_acquisition_recordings
+    series_paths = spikeinterface.extractors.NwbRecordingExtractor.fetch_available_electrical_series_paths(
+        file_path=url, stream_mode="remfile"
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 919, in fetch_available_electrical_series_paths
+    file_handle = read_file_from_backend(
+        file_path=file_path,
+        stream_mode=stream_mode,
+        storage_options=storage_options,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 60, in read_file_from_backend
+    rfile = remfile.File(file_path)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
+Error while reading the ElectricalSeries rates for `2f0c6b0f-dc77-4f99-8291-40182bb7c33d` (dandiset ID 001546, path sub-mk355/sub-mk355_ses-mk355-07-27-2025/sub-mk355_ses-mk355-07-27-2025_desc-v2_ophys.nwb.zarr, URL https://dandiarchive.s3.amazonaws.com/zarr/2f0c6b0f-dc77-4f99-8291-40182bb7c33d/)!
+
+<class 'remfile.RemFile._PermanentHTTPError'>: Error getting file length: 404 Not Found
+
+Traceback (most recent call last):
+  File "/opt/venv/lib/python3.13/site-packages/dandi_cache_utils/_runner.py", line 282, in attempt
+    value = process(item, scope) if takes_scope else process(item)
+            ~~~~~~~^^^^^^^^^^^^^
+  File "/workspace/code/update.py", line 75, in assess
+    return file_qualifies(url)
+  File "/workspace/code/update.py", line 47, in file_qualifies
+    return any(
+        _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+    )
+  File "/workspace/code/update.py", line 48, in <genexpr>
+    _local_utils.is_above_rate_threshold(recording) for recording in _local_utils.get_acquisition_recordings(url)
+                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/workspace/code/_local_utils.py", line 26, in get_acquisition_recordings
+    series_paths = spikeinterface.extractors.NwbRecordingExtractor.fetch_available_electrical_series_paths(
+        file_path=url, stream_mode="remfile"
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 919, in fetch_available_electrical_series_paths
+    file_handle = read_file_from_backend(
+        file_path=file_path,
+        stream_mode=stream_mode,
+        storage_options=storage_options,
+    )
+  File "/opt/venv/lib/python3.13/site-packages/spikeinterface/extractors/nwbextractors.py", line 60, in read_file_from_backend
+    rfile = remfile.File(file_path)
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 104, in __init__
+    self.length = _get_content_length(
+                  ~~~~~~~~~~~~~~~~~~~^
+        _get_url_str(self._url), verbose=verbose, timeout=timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/venv/lib/python3.13/site-packages/remfile/RemFile.py", line 391, in _get_content_length
+    raise _PermanentHTTPError(message)
+remfile.RemFile._PermanentHTTPError: Error getting file length: 404 Not Found
+
+
