@@ -1,0 +1,36 @@
+2026-12-18T05:33:56Z INFO Logging to /tmp/logs/update_2026-12-18T05-33-56Z.log.
+2026-12-18T05:33:56Z INFO Update qualifying-lfp-content-ids (base directory /tmp).
+2026-12-18T05:34:01Z INFO Processing 30 items (226513 already recorded).
+2026-12-18T05:34:02Z INFO [1/30] 0f59412b-8f71-46da-bc55-9ede73ecb1e8: does not qualify; 1.3 s; peak memory 367 MiB.
+2026-12-18T05:34:03Z INFO [2/30] 10f35485-dd60-42d4-b08b-b483ada7441b: does not qualify; 0.6 s; peak memory 367 MiB.
+2026-12-18T05:34:04Z INFO [3/30] 115d8956-2c20-48f2-9ba5-444631721dc5: does not qualify; 1.2 s; peak memory 367 MiB.
+2026-12-18T05:34:25Z INFO [4/30] 13819dfe-6415-401b-b7af-64c52e25b477: does not qualify; 20.6 s; peak memory 376 MiB.
+2026-12-18T05:34:40Z INFO [5/30] 1b3aa44e-b7b3-4d50-88eb-12f221ea6888: does not qualify; 15.7 s; peak memory 376 MiB.
+2026-12-18T05:34:41Z INFO [6/30] 23ca4988-7123-4ff7-a6d5-b25c7f451c63: does not qualify; 0.5 s; peak memory 376 MiB.
+2026-12-18T05:34:41Z INFO [7/30] 26c910a7-e38f-40dc-b4fe-f1c7bd3f3574: does not qualify; 0.5 s; peak memory 376 MiB.
+2026-12-18T05:34:42Z INFO [8/30] 36c7da3e-36c6-4297-a04c-d8002039a30a: does not qualify; 1.2 s; peak memory 376 MiB.
+2026-12-18T05:34:58Z INFO [9/30] 37fdcea9-b010-4cc0-ae34-def72f6c83f3: does not qualify; 15.9 s; peak memory 376 MiB.
+2026-12-18T05:35:09Z INFO [10/30] 4db9b845-adec-4772-9e68-4976b9b5d8d4: does not qualify; 10.4 s; peak memory 376 MiB.
+2026-12-18T05:35:17Z INFO [11/30] 554978b6-8cdc-4f67-a54f-d9c4ffd4a50c: does not qualify; 8.3 s; peak memory 376 MiB.
+2026-12-18T05:35:44Z INFO [12/30] 5c71beac-76ed-4f47-9ad2-129ccdcd70ba: does not qualify; 26.6 s; peak memory 392 MiB.
+2026-12-18T05:36:00Z INFO [13/30] 63e6647b-2bfc-418a-b543-cf82830fa1f7: does not qualify; 15.9 s; peak memory 392 MiB.
+2026-12-18T05:36:23Z INFO [14/30] 746bfb8b-7c7a-4be7-a921-40efc3bbf5d1: does not qualify; 23.5 s; peak memory 392 MiB.
+2026-12-18T05:37:22Z INFO [15/30] 77014f35-450a-4b0d-8536-228b8c93f2b7: does not qualify; 59.3 s; peak memory 499 MiB.
+2026-12-18T05:37:49Z INFO [16/30] 784ce847-0e79-4ef2-a30f-926385941314: does not qualify; 26.6 s; peak memory 499 MiB.
+2026-12-18T05:37:53Z INFO [17/30] 8eecd8e3-8bd7-47df-a63a-51d9a3fcda98: does not qualify; 3.7 s; peak memory 499 MiB.
+2026-12-18T05:38:10Z INFO [18/30] a76d0f54-e2a0-45e0-b6e8-57f4414cc151: does not qualify; 17.5 s; peak memory 499 MiB.
+2026-12-18T05:38:17Z INFO [19/30] ad12dc54-7a2b-4625-99b4-cad0a43d0b0e: does not qualify; 6.8 s; peak memory 499 MiB.
+2026-12-18T05:38:27Z INFO [20/30] b3bfd8a7-899c-4c50-9feb-6553af7c50a3: does not qualify; 10.4 s; peak memory 499 MiB.
+2026-12-18T05:38:28Z INFO [21/30] b52f3082-499c-4242-82e7-e6391d24206f: does not qualify; 1.1 s; peak memory 499 MiB.
+2026-12-18T05:38:59Z INFO [22/30] c1924513-2860-4d80-9d39-a65a6a774e71: does not qualify; 30.3 s; peak memory 499 MiB.
+2026-12-18T05:39:10Z INFO [23/30] cbd565cf-b827-48a0-a650-916c667fb4af: does not qualify; 11.7 s; peak memory 499 MiB.
+2026-12-18T05:39:20Z INFO [24/30] d5d739d3-de9b-4f78-a1e6-d2a2a5988653: does not qualify; 9.5 s; peak memory 499 MiB.
+2026-12-18T05:39:32Z INFO [25/30] da701301-929a-40c3-9f5e-7680a2eb005b: does not qualify; 12.5 s; peak memory 499 MiB.
+2026-12-18T05:39:53Z INFO [26/30] dd049545-6150-4fd7-a5a0-61d277a13a30: does not qualify; 20.7 s; peak memory 499 MiB.
+2026-12-18T05:40:04Z INFO [27/30] e5d983b2-6f7e-43d1-b6d7-9fe2d06676ed: does not qualify; 11.2 s; peak memory 499 MiB.
+2026-12-18T05:40:22Z INFO [28/30] eb2fc834-97a9-49e3-ba6b-1f36e36c8022: does not qualify; 17.3 s; peak memory 499 MiB.
+2026-12-18T05:40:29Z INFO [29/30] eb528927-85ef-479b-aadd-ff51d3dbd095: does not qualify; 7.8 s; peak memory 499 MiB.
+2026-12-18T05:40:55Z INFO [30/30] ff7702ac-98d6-464b-981d-cd9306e2753b: does not qualify; 25.7 s; peak memory 499 MiB.
+2026-12-18T05:40:57Z INFO Wrote 226543 records to /tmp/derivatives/qualifying_lfp_content_ids.zarr (30 new, 0 failed) in 6.9 min (peak memory 617 MiB).
+2026-12-18T05:40:57Z INFO Batch summary: considered=30 new=30 failed=0 left=0 stopped=none
+2026-12-18T05:40:57Z INFO Progress: 226,541 of 226,541 candidates recorded (100.0%).
