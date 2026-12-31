@@ -1,0 +1,20 @@
+2026-12-31T17:59:32Z INFO Logging to /tmp/logs/update_2026-12-31T17-59-32Z.log.
+2026-12-31T17:59:32Z INFO Update qualifying-lfp-content-ids (base directory /tmp).
+2026-12-31T17:59:36Z INFO Processing 14 items (234459 already recorded).
+2026-12-31T17:59:38Z INFO [1/14] 0a5b3972-5eb1-4f73-a601-a97a916e13a4: does not qualify; 2.0 s; peak memory 379 MiB.
+2026-12-31T17:59:39Z INFO [2/14] 14deac3b-1105-4bdf-858f-a8a61e3f5702: does not qualify; 1.7 s; peak memory 379 MiB.
+2026-12-31T17:59:41Z INFO [3/14] 19c6ba09-4d46-4c4d-9719-7481cbf43d8b: does not qualify; 1.7 s; peak memory 379 MiB.
+2026-12-31T17:59:43Z INFO [4/14] 1f44de3b-fb94-402c-b057-12cf88b0bbae: does not qualify; 1.8 s; peak memory 379 MiB.
+2026-12-31T17:59:44Z INFO [5/14] 266eedf4-e2cc-4fa2-94f4-f41801238816: does not qualify; 1.7 s; peak memory 379 MiB.
+2026-12-31T17:59:46Z INFO [6/14] 3be7e66a-e683-4d85-a55e-4708938889ef: does not qualify; 1.6 s; peak memory 379 MiB.
+2026-12-31T17:59:47Z INFO [7/14] 49b8d914-17b8-4606-96a3-ab127e3ac073: does not qualify; 1.5 s; peak memory 379 MiB.
+2026-12-31T17:59:49Z INFO [8/14] 5496ceb4-fe8c-44a4-ba45-7da31e5c4a77: does not qualify; 1.6 s; peak memory 379 MiB.
+2026-12-31T17:59:51Z INFO [9/14] 5fe9cda6-5abe-4ae0-be30-07130079ddfb: does not qualify; 1.7 s; peak memory 379 MiB.
+2026-12-31T17:59:52Z INFO [10/14] 69fb5bb1-a54f-468d-afd5-813d6273399d: does not qualify; 1.6 s; peak memory 379 MiB.
+2026-12-31T17:59:54Z INFO [11/14] 7ea6b8c3-3964-422f-ba52-2a0c80702735: does not qualify; 1.6 s; peak memory 379 MiB.
+2026-12-31T17:59:55Z INFO [12/14] 9d0df19d-0df5-4514-8cd8-77cd98f80653: does not qualify; 1.5 s; peak memory 379 MiB.
+2026-12-31T17:59:57Z INFO [13/14] ab736883-4e5a-4b67-bfe9-d03634be191c: does not qualify; 1.5 s; peak memory 379 MiB.
+2026-12-31T17:59:59Z INFO [14/14] e2383b96-19c5-4562-98d2-07e0bf0192fd: does not qualify; 1.7 s; peak memory 379 MiB.
+2026-12-31T18:00:00Z INFO Wrote 234473 records to /tmp/derivatives/qualifying_lfp_content_ids.zarr (14 new, 0 failed) in 0.4 min (peak memory 435 MiB).
+2026-12-31T18:00:00Z INFO Batch summary: considered=14 new=14 failed=0 left=0 stopped=none
+2026-12-31T18:00:00Z INFO Progress: 234,466 of 234,466 candidates recorded (100.0%).
